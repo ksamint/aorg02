@@ -1,0 +1,15 @@
+{
+  "name": "aorg02",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit && tsc --noEmit --target ES2022 --module NodeNext --strict scripts/*.ts && node scripts/check.ts",
+    "start": "npm run build && node scripts/serve.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "cheerio": "^1.2.0",
+    "typescript": "^5.9.3"
+  }
+}

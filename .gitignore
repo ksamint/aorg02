@@ -1,0 +1,5 @@
+node_modules/
+public/assets/
+/target/
+sources/downloads/
+sources/original/
