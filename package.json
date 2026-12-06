@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "check": "tsc --noEmit && tsc --noEmit --target ES2022 --module NodeNext --strict scripts/*.ts && node scripts/check.ts",
-    "start": "npm run build && node scripts/serve.ts"
+    "check": "tsc --noEmit && tsc --noEmit --target ES2022 --module NodeNext --strict --allowImportingTsExtensions scripts/*.ts && node scripts/check.ts && node scripts/build-index.ts --check",
+    "start": "npm run build && node scripts/serve.ts",
+    "build:index": "node scripts/build-index.ts"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

@@ -1,0 +1,1013 @@
+[
+  {
+    "name": "Nothing rated",
+    "answers": {},
+    "expect": {
+      "version": "0.1.0",
+      "stage": 1,
+      "answered": 0,
+      "total": 29,
+      "complete": false,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 0,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 0,
+          "answered": 0,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 0,
+          "answered": 0,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 0,
+          "answered": 0,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "s-planning",
+            "s-registry",
+            "s-access",
+            "e-identity",
+            "e-authority",
+            "e-work",
+            "e-audit",
+            "e-gate1",
+            "e-gate2"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "s-planning",
+        "s-registry",
+        "s-access",
+        "e-identity",
+        "e-authority",
+        "e-work",
+        "e-audit",
+        "e-gate1",
+        "e-gate2"
+      ]
+    }
+  },
+  {
+    "name": "Survive layer at the pass mark, stage 1",
+    "answers": {
+      "stage": 1,
+      "values": {
+        "c1": 2,
+        "c2": 2,
+        "c3": 2,
+        "c4": 2,
+        "s-planning": 2,
+        "s-registry": 2,
+        "s-access": 2,
+        "e-identity": 2,
+        "e-authority": 2,
+        "e-work": 2,
+        "e-audit": 2,
+        "e-gate1": 2,
+        "e-gate2": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 1,
+      "answered": 13,
+      "total": 29,
+      "complete": false,
+      "level": 1,
+      "level_name": "Let in",
+      "overall": 33,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 40,
+          "answered": 4,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 29,
+          "answered": 3,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 50,
+          "answered": 6,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": true,
+      "next": []
+    }
+  },
+  {
+    "name": "Full marks except one Survive condition: no compensation",
+    "answers": {
+      "stage": 4,
+      "values": {
+        "c1": 1,
+        "c2": 2,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2,
+        "c9": 2,
+        "c10": 2,
+        "s-planning": 3,
+        "s-registry": 3,
+        "s-access": 3,
+        "s-evaluation": 3,
+        "s-pod": 3,
+        "s-apprentice": 3,
+        "s-record": 3,
+        "e-identity": 2,
+        "e-authority": 2,
+        "e-work": 2,
+        "e-audit": 2,
+        "e-gate1": 2,
+        "e-gate2": 2,
+        "e-gate3": 2,
+        "e-gate4": 2,
+        "e-definitions": 2,
+        "e-gate5": 2,
+        "e-gateway": 2,
+        "e-modules": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 4,
+      "answered": 29,
+      "total": 29,
+      "complete": true,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 31,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 95,
+          "answered": 10,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 100,
+          "answered": 7,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 100,
+          "answered": 12,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c1"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "last",
+          "passed": true,
+          "failing": []
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "name": "Full marks",
+    "answers": {
+      "stage": 4,
+      "values": {
+        "c1": 2,
+        "c2": 2,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2,
+        "c9": 2,
+        "c10": 2,
+        "s-planning": 3,
+        "s-registry": 3,
+        "s-access": 3,
+        "s-evaluation": 3,
+        "s-pod": 3,
+        "s-apprentice": 3,
+        "s-record": 3,
+        "e-identity": 2,
+        "e-authority": 2,
+        "e-work": 2,
+        "e-audit": 2,
+        "e-gate1": 2,
+        "e-gate2": 2,
+        "e-gate3": 2,
+        "e-gate4": 2,
+        "e-definitions": 2,
+        "e-gate5": 2,
+        "e-gateway": 2,
+        "e-modules": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 4,
+      "answered": 29,
+      "total": 29,
+      "complete": true,
+      "level": 3,
+      "level_name": "Holds",
+      "overall": 100,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 100,
+          "answered": 10,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 100,
+          "answered": 7,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 100,
+          "answered": 12,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "perform",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "last",
+          "passed": true,
+          "failing": []
+        }
+      ],
+      "on_track": true,
+      "next": []
+    }
+  },
+  {
+    "name": "Survive and Perform passed, Last open, stage 2",
+    "answers": {
+      "stage": 2,
+      "values": {
+        "c1": 2,
+        "c2": 2,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "c7": 2,
+        "c8": 2,
+        "c9": 1,
+        "c10": 1,
+        "s-planning": 2,
+        "s-registry": 2,
+        "s-access": 2,
+        "s-evaluation": 2,
+        "s-pod": 2,
+        "s-apprentice": 1,
+        "s-record": 1,
+        "e-identity": 2,
+        "e-authority": 2,
+        "e-work": 2,
+        "e-audit": 2,
+        "e-gate1": 2,
+        "e-gate2": 2,
+        "e-gate3": 2,
+        "e-gate4": 2,
+        "e-definitions": 2,
+        "e-gate5": 2,
+        "e-gateway": 1,
+        "e-modules": 1
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 2,
+      "answered": 29,
+      "total": 29,
+      "complete": true,
+      "level": 2,
+      "level_name": "Pays back",
+      "overall": 67,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 90,
+          "answered": 10,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 57,
+          "answered": 7,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 92,
+          "answered": 12,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "perform",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": true,
+      "next": []
+    }
+  },
+  {
+    "name": "Written down everywhere, conditions partly, embedding empty",
+    "answers": {
+      "stage": 3,
+      "values": {
+        "c1": 1,
+        "c2": 1,
+        "c3": 1,
+        "c4": 1,
+        "c5": 1,
+        "c6": 1,
+        "c7": 1,
+        "c8": 1,
+        "c9": 1,
+        "c10": 1,
+        "s-planning": 1,
+        "s-registry": 1,
+        "s-access": 1,
+        "s-evaluation": 1,
+        "s-pod": 1,
+        "s-apprentice": 1,
+        "s-record": 1
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 3,
+      "answered": 17,
+      "total": 29,
+      "complete": false,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 0,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 50,
+          "answered": 10,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 33,
+          "answered": 7,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 0,
+          "answered": 0,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "s-planning",
+            "s-registry",
+            "s-access",
+            "e-identity",
+            "e-authority",
+            "e-work",
+            "e-audit",
+            "e-gate1",
+            "e-gate2"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "s-planning",
+        "s-registry",
+        "s-access",
+        "e-identity",
+        "e-authority",
+        "e-work",
+        "e-audit",
+        "e-gate1",
+        "e-gate2",
+        "c6",
+        "c7",
+        "s-evaluation",
+        "e-gate3",
+        "e-gate4",
+        "e-definitions",
+        "c5",
+        "c8",
+        "s-pod",
+        "e-gate5",
+        "s-apprentice",
+        "e-gateway"
+      ]
+    }
+  },
+  {
+    "name": "Rounding half up in a sub-index",
+    "answers": {
+      "stage": 1,
+      "values": {
+        "c1": 1,
+        "s-planning": 3,
+        "e-identity": 2,
+        "e-authority": 1
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 1,
+      "answered": 4,
+      "total": 29,
+      "complete": false,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 5,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 5,
+          "answered": 1,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 14,
+          "answered": 1,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 13,
+          "answered": 2,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "s-registry",
+            "s-access",
+            "e-authority",
+            "e-work",
+            "e-audit",
+            "e-gate1",
+            "e-gate2"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "s-registry",
+        "s-access",
+        "e-authority",
+        "e-work",
+        "e-audit",
+        "e-gate1",
+        "e-gate2"
+      ]
+    }
+  },
+  {
+    "name": "Invalid ratings are ignored and the stage is clamped",
+    "answers": {
+      "stage": 9,
+      "values": {
+        "c1": 5,
+        "c2": 1.5,
+        "c4": -1,
+        "c5": 2,
+        "s-access": 4,
+        "e-work": 2,
+        "nope": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 4,
+      "answered": 2,
+      "total": 29,
+      "complete": false,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 3,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 10,
+          "answered": 1,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 0,
+          "answered": 0,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 8,
+          "answered": 1,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "s-planning",
+            "s-registry",
+            "s-access",
+            "e-identity",
+            "e-authority",
+            "e-audit",
+            "e-gate1",
+            "e-gate2"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c6",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "s-planning",
+        "s-registry",
+        "s-access",
+        "e-identity",
+        "e-authority",
+        "e-audit",
+        "e-gate1",
+        "e-gate2",
+        "c6",
+        "c7",
+        "s-evaluation",
+        "e-gate3",
+        "e-gate4",
+        "e-definitions",
+        "c8",
+        "s-pod",
+        "e-gate5",
+        "s-apprentice",
+        "e-gateway",
+        "c9",
+        "c10",
+        "s-record",
+        "e-modules"
+      ]
+    }
+  },
+  {
+    "name": "Survive passed and half of Perform passed, stage 3",
+    "answers": {
+      "stage": 3,
+      "values": {
+        "c1": 2,
+        "c2": 2,
+        "c3": 2,
+        "c4": 2,
+        "c5": 2,
+        "c6": 2,
+        "s-planning": 2,
+        "s-registry": 2,
+        "s-access": 2,
+        "s-evaluation": 2,
+        "e-identity": 2,
+        "e-authority": 2,
+        "e-work": 2,
+        "e-audit": 2,
+        "e-gate1": 2,
+        "e-gate2": 2,
+        "e-gate3": 2,
+        "e-gate4": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 3,
+      "answered": 18,
+      "total": 29,
+      "complete": false,
+      "level": 1,
+      "level_name": "Let in",
+      "overall": 50,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 60,
+          "answered": 6,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 38,
+          "answered": 4,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 67,
+          "answered": 8,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": true,
+          "failing": []
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c7",
+            "c8",
+            "s-pod",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c7",
+        "e-definitions",
+        "c8",
+        "s-pod",
+        "e-gate5",
+        "s-apprentice",
+        "e-gateway"
+      ]
+    }
+  },
+  {
+    "name": "A missing or zero stage reads as stage 1",
+    "answers": {
+      "stage": 0,
+      "values": {
+        "c1": 2,
+        "c6": 2
+      }
+    },
+    "expect": {
+      "version": "0.1.0",
+      "stage": 1,
+      "answered": 2,
+      "total": 29,
+      "complete": false,
+      "level": 0,
+      "level_name": "Not yet let in",
+      "overall": 3,
+      "sub_indices": [
+        {
+          "id": "conditions",
+          "score": 20,
+          "answered": 2,
+          "total": 10
+        },
+        {
+          "id": "setup",
+          "score": 0,
+          "answered": 0,
+          "total": 7
+        },
+        {
+          "id": "embedding",
+          "score": 0,
+          "answered": 0,
+          "total": 12
+        }
+      ],
+      "layers": [
+        {
+          "id": "survive",
+          "passed": false,
+          "failing": [
+            "c2",
+            "c3",
+            "c4",
+            "s-planning",
+            "s-registry",
+            "s-access",
+            "e-identity",
+            "e-authority",
+            "e-work",
+            "e-audit",
+            "e-gate1",
+            "e-gate2"
+          ]
+        },
+        {
+          "id": "perform",
+          "passed": false,
+          "failing": [
+            "c5",
+            "c7",
+            "c8",
+            "s-evaluation",
+            "s-pod",
+            "e-gate3",
+            "e-gate4",
+            "e-definitions",
+            "e-gate5"
+          ]
+        },
+        {
+          "id": "last",
+          "passed": false,
+          "failing": [
+            "c9",
+            "c10",
+            "s-apprentice",
+            "s-record",
+            "e-gateway",
+            "e-modules"
+          ]
+        }
+      ],
+      "on_track": false,
+      "next": [
+        "c2",
+        "c3",
+        "c4",
+        "s-planning",
+        "s-registry",
+        "s-access",
+        "e-identity",
+        "e-authority",
+        "e-work",
+        "e-audit",
+        "e-gate1",
+        "e-gate2"
+      ]
+    }
+  }
+]

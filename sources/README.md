@@ -184,3 +184,21 @@
 - [WARC, Binet and Field: what's changed (emotion and long-term effects)](<https://www.warc.com/newsandopinion/news/binet_and_field_whats_changed/39503>)
 - [WIPO, Mixue: from China's streets to global fast-food giant](<https://www.wipo.int/web/ip-advantage/w/stories/mixue-ice-cream-and-tea-from-china-s-streets-to-global-fast-food-giant>)
 - [Yicai Global, Son of Midea's founder loses seat on the board](<https://yicaiglobal.com/news/son-of-mideas-founder-loses-seat-on-chinese-home-appliance-giants-board>)
+
+## AI-Native Organization Index
+
+- [GitLab, The AI maturity ladder (AI-native playbook)](<https://about.gitlab.com/ai-native-playbook/about/maturity-ladder/>)
+- [Becker, Knackstedt and Pöppelbuß, Developing maturity models for IT management: a procedure model and its application (BISE, 2009)](<https://aisel.aisnet.org/bise/vol1/iss3/1>)
+- [Pöppelbuß and Röglinger, What makes a useful maturity model? A framework of general design principles (ECIS, 2011)](<https://core.ac.uk/download/301351448.pdf>)
+- [中国信通院人工智能研究所, 智能原生（AI Native）研究报告 1.0：企业智能原生转型框架与实践 (2026), Eastmoney copy](<https://data.eastmoney.com/report/info/AP202611091831543127.html>)
+- [MITRE, AI Maturity Model and Organizational Assessment Tool Guide (2023)](<https://mitre.org/sites/default/files/2023-11/PR-22-1879-MITRE-AI-Maturity-Model-and-Organizational-Assessment-Tool-Guide.pdf>)
+- [MIT Sloan on MIT CISR, How to boost your organization's AI maturity level](<https://mitsloan.mit.edu/ideas-made-to-matter/how-to-boost-your-organizations-ai-maturity-level>)
+- [Sadiq, Safie, Abd Rahman and Goudarzi, Artificial intelligence maturity model: a systematic literature review (PeerJ Computer Science, 2021)](<https://peerj.com/articles/cs-661>)
+- [Towards AI-driven organizations: an interview study and maturity model (TU Eindhoven research portal)](<https://research.tue.nl/en/publications/towards-ai-driven-organizations/>)
+- [Searce, The future of AI-native operations: the AI-Native Index (AINI)](<https://searce.com/archive/article-the-future-of-ai-native-operations>)
+- [DoNews, 首个企业应用 AI 成熟度模型 AIM² 亮相外滩大会](<https://www.donews.com/news/detail/4/6108908.html>)
+- [Gartner, What "AI-native" means for enterprise organizations](<https://www.gartner.com/en/articles/ai-native>)
+- [IDC, Inside the 2026 AI MaturityScape Benchmark: AI-Fueled Organization](<https://www.idc.com/resource-center/blog/ambition-is-everywhere-maturity-is-rare-inside-idcs-2026-ai-maturityscape-benchmark/>)
+- [OECD and JRC, Handbook on Constructing Composite Indicators: Methodology and User Guide (2008)](<https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html>)
+- [Carnegie Mellon SEI, AI Adoption Maturity Model overview (2025)](<https://www.sei.cmu.edu/documents/6413/AI-Maturity-Model-Overview.pdf>)
+- [ServiceNow, Enterprise AI Maturity Index 2026](<https://www.servicenow.com/workflow/ai/enterprise-ai-maturity-index-2026.html>)

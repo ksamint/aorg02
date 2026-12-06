@@ -1,10 +1,12 @@
+mod ai_index;
+
 use std::{net::Ipv4Addr, sync::Arc};
 
 use axum::{
     Json, Router,
     extract::{Path, Query, State},
     http::StatusCode,
-    routing::get,
+    routing::{get, post},
 };
 use rmcp::{
     ErrorData, ServerHandler, ServiceExt,
@@ -31,6 +33,8 @@ struct Playbook {
 struct Catalog {
     playbooks: Vec<Playbook>,
     sources: Vec<Value>,
+    index: ai_index::Definition,
+    index_json: Value,
 }
 
 #[derive(Default, Deserialize, JsonSchema)]
@@ -73,9 +77,12 @@ impl Catalog {
                     .join(" "),
             })
             .collect();
+        let index = include_str!("../data/ai-native-index.json");
         Ok(Self {
             playbooks,
             sources: serde_json::from_str(include_str!("../sources/index.json"))?,
+            index: serde_json::from_str(index)?,
+            index_json: serde_json::from_str(index)?,
         })
     }
 
@@ -137,6 +144,28 @@ impl PlaybookMcp {
     ) -> rmcp::Json<Value> {
         rmcp::Json(self.0.search(query))
     }
+
+    #[tool(
+        description = "Read the AI-Native Organization Index: stages, layers, scales and every statement with its ID."
+    )]
+    async fn get_index(&self) -> rmcp::Json<Value> {
+        let mut index = self.0.index_json.clone();
+        if let Some(fields) = index.as_object_mut() {
+            fields.remove("ui");
+            fields.remove("translations");
+        }
+        rmcp::Json(index)
+    }
+
+    #[tool(
+        description = "Score one organization on the AI-Native Organization Index. Pass the rollout stage and a rating per statement ID from get_index."
+    )]
+    async fn score_index(
+        &self,
+        Parameters(answers): Parameters<ai_index::Answers>,
+    ) -> rmcp::Json<Value> {
+        rmcp::Json(json!(self.0.index.score(&answers)))
+    }
 }
 
 #[tool_handler]
@@ -170,6 +199,18 @@ fn api(catalog: Arc<Catalog>) -> Router {
             get(
                 |State(data): State<Arc<Catalog>>, Query(query): Query<SourceQuery>| async move {
                     Json(data.search(query))
+                },
+            ),
+        )
+        .route(
+            "/api/index",
+            get(|State(data): State<Arc<Catalog>>| async move { Json(data.index_json.clone()) }),
+        )
+        .route(
+            "/api/index/score",
+            post(
+                |State(data): State<Arc<Catalog>>, Json(answers): Json<ai_index::Answers>| async move {
+                    Json(json!(data.index.score(&answers)))
                 },
             ),
         )
@@ -210,7 +251,7 @@ mod tests {
     #[test]
     fn catalog_lists_views_and_pages_text() {
         let catalog = Catalog::load().unwrap();
-        assert_eq!(catalog.playbooks.len(), 6);
+        assert_eq!(catalog.playbooks.len(), 7);
         assert!(catalog.read("missing", 0).is_none());
         let first = catalog.read("org", 0).unwrap();
         assert_eq!(first["next_offset"], TEXT_SIZE);
@@ -238,5 +279,28 @@ mod tests {
         });
         assert_eq!(past_end["items"], json!([]));
         assert_eq!(past_end["next_offset"], Value::Null);
+    }
+
+    #[test]
+    fn index_scoring_matches_the_shared_cases() {
+        #[derive(Deserialize)]
+        struct Case {
+            name: String,
+            answers: ai_index::Answers,
+            expect: ai_index::Report,
+        }
+        let catalog = Catalog::load().unwrap();
+        let cases: Vec<Case> =
+            serde_json::from_str(include_str!("../data/ai-native-index.cases.json")).unwrap();
+        assert!(cases.len() >= 6);
+        for case in cases {
+            assert_eq!(
+                catalog.index.score(&case.answers),
+                case.expect,
+                "{}",
+                case.name
+            );
+        }
+        assert_eq!(catalog.read("index", 0).unwrap()["title"], "Index");
     }
 }

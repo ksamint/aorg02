@@ -1,3 +1,5 @@
+import { indexMessages } from './ai-index-messages.js';
+
 const messages = {
   'Playbook Map Collection': ['实战手册地图集', '實戰手冊地圖集'],
   'Three playbooks, one map and one ontology, generated from one source.': ['一套资料生成三本手册、一张地图和一个本体。', '一套資料生成三本手冊、一張地圖和一個本體。'],
@@ -411,7 +413,8 @@ picker.addEventListener('change', () => {
 
 if (locale !== 'en') {
   const column = locale === 'zh-CN' ? 0 : 1;
-  const dictionary = new Map(Object.entries(messages));
+  // The Index view brings its own generated messages; the hand-written dictionary wins where both have a key.
+  const dictionary = new Map<string, readonly string[]>([...Object.entries(indexMessages), ...Object.entries(messages)]);
   const translate = (value: string) => {
     const key = value.trim();
     const label = dictionary.get(key)?.[column];
@@ -423,7 +426,7 @@ if (locale !== 'en') {
     }
     return label ? value.replace(key, label) : value;
   };
-  const labels = '.brand, .tabs, .nav, .eyebrow, .pcard b, .go, h1, h2, h3, button, summary, .seg span, .src-count, .reg-count, .link-count, [aria-live], #map .cv, #map .hero, #map-canvas ~ p';
+  const labels = '.brand, .tabs, .nav, .eyebrow, .pcard b, .pcard[href="#index"] span, .go, h1, h2, h3, button, summary, .seg span, .src-count, .reg-count, .link-count, [aria-live], #map .cv, #map .hero, #map-canvas ~ p, #index';
   const attributes = ['placeholder', 'aria-label'];
   const localize = (root: ParentNode) => {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);

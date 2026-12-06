@@ -1,0 +1,1742 @@
+{
+  "id": "ai-native-organization-index",
+  "version": "0.1.0",
+  "date": "2026-12-06",
+  "status": "Diagnostic for one organization. Not a validated instrument and not yet run in a pilot.",
+  "name": "AI-Native Organization Index",
+  "aliases": [
+    "AI 原生组织指数",
+    "AI 原生組織指數",
+    "智能原生组织指数"
+  ],
+  "level_zero": "Not yet let in",
+  "stages": [
+    {
+      "n": 1,
+      "name": "Founding",
+      "looks_like": "First agents in one unit"
+    },
+    {
+      "n": 2,
+      "name": "Professionalizing",
+      "looks_like": "One unit runs a full cycle"
+    },
+    {
+      "n": 3,
+      "name": "Scaling",
+      "looks_like": "Several units, a second module"
+    },
+    {
+      "n": 4,
+      "name": "Coordinating",
+      "looks_like": "Whole organization, outside agents"
+    }
+  ],
+  "layers": [
+    {
+      "id": "survive",
+      "name": "Survive",
+      "question": "Can agents be let in?",
+      "level_name": "Let in"
+    },
+    {
+      "id": "perform",
+      "name": "Perform",
+      "question": "Does it pay back?",
+      "level_name": "Pays back"
+    },
+    {
+      "id": "last",
+      "name": "Last",
+      "question": "Does it hold?",
+      "level_name": "Holds"
+    }
+  ],
+  "scales": {
+    "yes": [
+      "Not yet",
+      "Partly",
+      "Yes"
+    ],
+    "maturity": [
+      "In people's heads",
+      "Written down",
+      "Run on a calendar",
+      "Measured and improved"
+    ]
+  },
+  "sub_indices": [
+    {
+      "id": "conditions",
+      "name": "Conditions",
+      "question": "What must be true: the ten factors of the agentic organization.",
+      "reads": "The ten factors of the agentic organization",
+      "scale": "yes",
+      "pass": 2,
+      "items": [
+        {
+          "id": "c1",
+          "title": "Work planned first",
+          "statement": "Every task type an agent does was given to it on purpose, against written criteria.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            1
+          ],
+          "evidence": [
+            {
+              "text": "Work plan: task types by human, agent or pair",
+              "href": "#agent-d-work_plan"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "One registry",
+          "statement": "We can list every agent at work, what it may do, and which person sponsors it.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            2
+          ],
+          "evidence": [
+            {
+              "text": "Agent register with sponsors",
+              "href": "#agent-d-agent_register"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "title": "Human sponsor",
+          "statement": "For any agent output, we can name the person accountable for it within a minute.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            3
+          ],
+          "evidence": [
+            {
+              "text": "Agent register with sponsors",
+              "href": "#agent-d-agent_register"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "title": "Platform authority",
+          "statement": "An agent cannot take an action its role does not allow, even when it is told to.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            4
+          ],
+          "evidence": [
+            {
+              "text": "Base roles and permission manifests",
+              "href": "#agent-d-role_model"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "title": "Redesigned workflows",
+          "statement": "In at least one process, the steps and the team changed, not only the tools.",
+          "layer": "perform",
+          "stage": 3,
+          "factors": [
+            5
+          ],
+          "evidence": [
+            {
+              "text": "Module map and boundary rules",
+              "href": "#agent-d-module_map"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "title": "Earned autonomy",
+          "statement": "Each agent's freedom to act is set per kind of task, on evaluation evidence, and has been lowered at least once.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            6
+          ],
+          "evidence": [
+            {
+              "text": "Autonomy ladder and grant rules",
+              "href": "#agent-d-autonomy_grants"
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "title": "Measured results",
+          "statement": "For our main agent use, we have a measured before-and-after, not only people's impressions.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            7
+          ],
+          "evidence": [
+            {
+              "text": "Pod scorecard: outcome, cost, corrections",
+              "href": "#agent-d-pod_scorecard"
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "title": "Delegate, review, escalate",
+          "statement": "Everyone who sponsors an agent has been trained and assessed on delegating, reviewing and escalating.",
+          "layer": "perform",
+          "stage": 3,
+          "factors": [
+            8
+          ],
+          "evidence": [
+            {
+              "text": "Skill ontology with levels and evidence",
+              "href": "#agent-d-skill_ontology"
+            }
+          ]
+        },
+        {
+          "id": "c9",
+          "title": "Path for juniors",
+          "statement": "We can name the work on which new staff learn judgment now that agents do the entry-level tasks.",
+          "layer": "last",
+          "stage": 4,
+          "factors": [
+            9
+          ],
+          "evidence": [
+            {
+              "text": "Apprenticeship plan for junior roles",
+              "href": "#agent-d-apprentice_plan"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "title": "Trust and law",
+          "statement": "Every people decision names a human decider and a reason, and every agent action can be traced.",
+          "layer": "last",
+          "stage": 4,
+          "factors": [
+            10
+          ],
+          "evidence": [
+            {
+              "text": "Audit log and people-decision record",
+              "href": "#agent-d-audit_log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "name": "Set-up",
+      "question": "What is run: seven systems, each with a rule, a routine, a record and one owner.",
+      "reads": "Seven agentic set-up systems, each a rule, a routine, a record and one owner",
+      "scale": "maturity",
+      "pass": 2,
+      "items": [
+        {
+          "id": "s-planning",
+          "title": "Work planning",
+          "statement": "Each unit decides which task types go to a person, an agent or a pair, against written criteria.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            1,
+            5
+          ],
+          "rule": "Task types by human, agent or pair, against written criteria",
+          "routine": "Quarterly task review",
+          "record": "Work plan; module map and boundary rules",
+          "owner": "Unit head",
+          "evidence": [
+            {
+              "text": "Work plan: task types by human, agent or pair",
+              "href": "#agent-d-work_plan"
+            },
+            {
+              "text": "Module map and boundary rules",
+              "href": "#agent-d-module_map"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Work",
+              "href": "#map-m-work"
+            }
+          ]
+        },
+        {
+          "id": "s-registry",
+          "title": "Registry and sponsorship",
+          "statement": "Every agent is registered with its own identity, its purpose, the tools it can reach and a named sponsor.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            2,
+            3
+          ],
+          "rule": "One identity, one purpose and one named sponsor per agent",
+          "routine": "Monthly count; joiner, mover and leaver steps",
+          "record": "Scope tree and principal list; agent register",
+          "owner": "People lead with technology lead",
+          "evidence": [
+            {
+              "text": "Scope tree and principal list",
+              "href": "#agent-d-scope_tree"
+            },
+            {
+              "text": "Agent register with sponsors",
+              "href": "#agent-d-agent_register"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Workforce",
+              "href": "#map-m-workforce"
+            },
+            {
+              "text": "Identity",
+              "href": "#map-m-identity"
+            }
+          ]
+        },
+        {
+          "id": "s-access",
+          "title": "Access and authority",
+          "statement": "Roles, limits and separation of duties are written as rules, and one check runs before every action.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            4
+          ],
+          "rule": "Six base roles, limits per role, separation of duties",
+          "routine": "Twice-yearly access review; a drill each quarter",
+          "record": "Permission manifests; authority rules",
+          "owner": "Risk owner with technology lead",
+          "evidence": [
+            {
+              "text": "Base roles and permission manifests",
+              "href": "#agent-d-role_model"
+            },
+            {
+              "text": "Authority rules: limits and separation of duties",
+              "href": "#agent-d-authority_rules"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Authority",
+              "href": "#map-m-authority"
+            }
+          ]
+        },
+        {
+          "id": "s-evaluation",
+          "title": "Evaluation and autonomy",
+          "statement": "Autonomy is granted per task type on evaluation evidence, reviewed by sponsors, and lowered after incidents.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            6,
+            8
+          ],
+          "rule": "Autonomy per task type, on evidence; who may sponsor",
+          "routine": "Weekly sample review; review at every grant, version change and incident",
+          "record": "Skill list; reference tasks; autonomy grants",
+          "owner": "Sponsor with the risk owner",
+          "evidence": [
+            {
+              "text": "Skill ontology with levels and evidence",
+              "href": "#agent-d-skill_ontology"
+            },
+            {
+              "text": "Reference tasks and evaluation set per role",
+              "href": "#agent-d-reference_tasks"
+            },
+            {
+              "text": "Autonomy ladder and grant rules",
+              "href": "#agent-d-autonomy_grants"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Workforce",
+              "href": "#map-m-workforce"
+            },
+            {
+              "text": "Authority",
+              "href": "#map-m-authority"
+            }
+          ]
+        },
+        {
+          "id": "s-pod",
+          "title": "Pod review",
+          "statement": "Each pod reviews outcome, cost per outcome and correction rate against a baseline recorded before launch.",
+          "layer": "perform",
+          "stage": 3,
+          "factors": [
+            5,
+            7
+          ],
+          "rule": "A baseline before launch; every cost measure read with a quality measure",
+          "routine": "Monthly pod review",
+          "record": "Pod scorecard",
+          "owner": "Pod lead with finance",
+          "evidence": [
+            {
+              "text": "Pod scorecard: outcome, cost, corrections",
+              "href": "#agent-d-pod_scorecard"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Strategy and Goals",
+              "href": "#map-m-strategy"
+            }
+          ]
+        },
+        {
+          "id": "s-apprentice",
+          "title": "Apprenticeship",
+          "statement": "Each role family keeps a planned number of junior seats and the practice tasks on which they learn judgment.",
+          "layer": "last",
+          "stage": 3,
+          "factors": [
+            9
+          ],
+          "rule": "Junior seats per role family, funded as training",
+          "routine": "Onboarding; yearly pipeline review",
+          "record": "Apprenticeship plan",
+          "owner": "People lead",
+          "evidence": [
+            {
+              "text": "Apprenticeship plan for junior roles",
+              "href": "#agent-d-apprentice_plan"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Workforce",
+              "href": "#map-m-workforce"
+            },
+            {
+              "text": "Knowledge and Learning",
+              "href": "#map-m-knowledge"
+            }
+          ]
+        },
+        {
+          "id": "s-record",
+          "title": "Law and record",
+          "statement": "Every people decision names a human decider and a reason, and the law in scope is reviewed on a schedule.",
+          "layer": "last",
+          "stage": 4,
+          "factors": [
+            10
+          ],
+          "rule": "A human decider and a reason for every people decision",
+          "routine": "Incident review; yearly review of law and a people-decision sample",
+          "record": "Audit log; people-decision record",
+          "owner": "Risk owner",
+          "evidence": [
+            {
+              "text": "Audit log and people-decision record",
+              "href": "#agent-d-audit_log"
+            }
+          ],
+          "held_in": [
+            {
+              "text": "Events and Audit",
+              "href": "#map-m-audit"
+            },
+            {
+              "text": "Governance, Risk and Compliance",
+              "href": "#map-m-grc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embedding",
+      "name": "Embedding",
+      "question": "Where it lives: the kernel, the build gates and the modules behind the check.",
+      "reads": "The six kernel pieces, the five build gates and the business modules behind the check",
+      "scale": "yes",
+      "pass": 2,
+      "items": [
+        {
+          "id": "e-identity",
+          "title": "Identity",
+          "statement": "One principal exists for every person, agent, service and outside party.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            2
+          ],
+          "evidence": [
+            {
+              "text": "Identity",
+              "href": "#map-m-identity"
+            }
+          ]
+        },
+        {
+          "id": "e-authority",
+          "title": "Authority",
+          "statement": "Permission rules, approval limits and autonomy grants are held in one place.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            4
+          ],
+          "evidence": [
+            {
+              "text": "Authority",
+              "href": "#map-m-authority"
+            }
+          ]
+        },
+        {
+          "id": "e-work",
+          "title": "Work",
+          "statement": "An answer of 'needs approval' opens a task in one work queue.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            3,
+            4
+          ],
+          "evidence": [
+            {
+              "text": "Work",
+              "href": "#map-m-work"
+            }
+          ]
+        },
+        {
+          "id": "e-audit",
+          "title": "Events and Audit",
+          "statement": "Every decision and every tool call is written to one log.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            10
+          ],
+          "evidence": [
+            {
+              "text": "Events and Audit",
+              "href": "#map-m-audit"
+            }
+          ]
+        },
+        {
+          "id": "e-gate1",
+          "title": "Access slice",
+          "statement": "Every app passes each permission through one check.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            4
+          ],
+          "evidence": [
+            {
+              "text": "Gate 1",
+              "href": "#map-build-1"
+            }
+          ]
+        },
+        {
+          "id": "e-gate2",
+          "title": "Org and registry",
+          "statement": "At least one app reads its users and limits from Workforce.",
+          "layer": "survive",
+          "stage": 1,
+          "factors": [
+            2
+          ],
+          "evidence": [
+            {
+              "text": "Gate 2",
+              "href": "#map-build-2"
+            }
+          ]
+        },
+        {
+          "id": "e-gate3",
+          "title": "Agent lifecycle",
+          "statement": "At least one agent has earned a higher autonomy level on evidence.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            6
+          ],
+          "evidence": [
+            {
+              "text": "Gate 3",
+              "href": "#map-build-3"
+            }
+          ]
+        },
+        {
+          "id": "e-gate4",
+          "title": "People development",
+          "statement": "At least one unit has completed a plan-to-evaluate cycle.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            8
+          ],
+          "evidence": [
+            {
+              "text": "Gate 4",
+              "href": "#map-build-4"
+            }
+          ]
+        },
+        {
+          "id": "e-definitions",
+          "title": "Definitions",
+          "statement": "Concepts, code lists and metric definitions are registered once and reused by every app.",
+          "layer": "perform",
+          "stage": 2,
+          "factors": [
+            7
+          ],
+          "evidence": [
+            {
+              "text": "Definitions",
+              "href": "#map-m-definitions"
+            }
+          ]
+        },
+        {
+          "id": "e-gate5",
+          "title": "Second module joins",
+          "statement": "A second module has joined, and the kernel needed no change.",
+          "layer": "perform",
+          "stage": 3,
+          "factors": [
+            5
+          ],
+          "evidence": [
+            {
+              "text": "Gate 5",
+              "href": "#map-build-5"
+            }
+          ]
+        },
+        {
+          "id": "e-gateway",
+          "title": "Gateway",
+          "statement": "One module catalogue routes every call and applies rate limits.",
+          "layer": "last",
+          "stage": 3,
+          "factors": [
+            5
+          ],
+          "evidence": [
+            {
+              "text": "Gateway",
+              "href": "#map-m-gateway"
+            }
+          ]
+        },
+        {
+          "id": "e-modules",
+          "title": "Modules behind the check",
+          "statement": "Every business module in use passes its permissions through the one check.",
+          "layer": "last",
+          "stage": 4,
+          "factors": [
+            4,
+            10
+          ],
+          "evidence": [
+            {
+              "text": "Where it lives",
+              "href": "#map-modules"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "read_with": [
+    "Outcome per pod",
+    "Cost per outcome",
+    "Human correction rate",
+    "Escalation quality",
+    "Time to proficiency",
+    "Time to each autonomy level",
+    "Agents per sponsor"
+  ],
+  "source_groups": [
+    "AI-native indexes",
+    "AI maturity indexes",
+    "Index method"
+  ],
+  "sources": [
+    {
+      "group": "AI-native indexes",
+      "title": "中国信通院人工智能研究所, 智能原生（AI Native）研究报告 1.0：企业智能原生转型框架与实践 (2026), Eastmoney copy",
+      "url": "https://data.eastmoney.com/report/info/AP202611091831543127.html",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI-native indexes",
+      "title": "Searce, The future of AI-native operations: the AI-Native Index (AINI)",
+      "url": "https://searce.com/archive/article-the-future-of-ai-native-operations",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI-native indexes",
+      "title": "Gartner, What \"AI-native\" means for enterprise organizations",
+      "url": "https://www.gartner.com/en/articles/ai-native",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI-native indexes",
+      "title": "GitLab, The AI maturity ladder (AI-native playbook)",
+      "url": "https://about.gitlab.com/ai-native-playbook/about/maturity-ladder/",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "MIT Sloan on MIT CISR, How to boost your organization's AI maturity level",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-to-boost-your-organizations-ai-maturity-level",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "Carnegie Mellon SEI, AI Adoption Maturity Model overview (2025)",
+      "url": "https://www.sei.cmu.edu/documents/6413/AI-Maturity-Model-Overview.pdf",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "IDC, Inside the 2026 AI MaturityScape Benchmark: AI-Fueled Organization",
+      "url": "https://www.idc.com/resource-center/blog/ambition-is-everywhere-maturity-is-rare-inside-idcs-2026-ai-maturityscape-benchmark/",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "ServiceNow, Enterprise AI Maturity Index 2026",
+      "url": "https://www.servicenow.com/workflow/ai/enterprise-ai-maturity-index-2026.html",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "DoNews, 首个企业应用 AI 成熟度模型 AIM² 亮相外滩大会",
+      "url": "https://www.donews.com/news/detail/4/6108908.html",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "MITRE, AI Maturity Model and Organizational Assessment Tool Guide (2023)",
+      "url": "https://mitre.org/sites/default/files/2023-11/PR-22-1879-MITRE-AI-Maturity-Model-and-Organizational-Assessment-Tool-Guide.pdf",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "AI maturity indexes",
+      "title": "Towards AI-driven organizations: an interview study and maturity model (TU Eindhoven research portal)",
+      "url": "https://research.tue.nl/en/publications/towards-ai-driven-organizations/",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "Index method",
+      "title": "OECD and JRC, Handbook on Constructing Composite Indicators: Methodology and User Guide (2008)",
+      "url": "https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "Index method",
+      "title": "Becker, Knackstedt and Pöppelbuß, Developing maturity models for IT management: a procedure model and its application (BISE, 2009)",
+      "url": "https://aisel.aisnet.org/bise/vol1/iss3/1",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "Index method",
+      "title": "Pöppelbuß and Röglinger, What makes a useful maturity model? A framework of general design principles (ECIS, 2011)",
+      "url": "https://core.ac.uk/download/301351448.pdf",
+      "read": "Abstract or summary"
+    },
+    {
+      "group": "Index method",
+      "title": "Sadiq, Safie, Abd Rahman and Goudarzi, Artificial intelligence maturity model: a systematic literature review (PeerJ Computer Science, 2021)",
+      "url": "https://peerj.com/articles/cs-661",
+      "read": "Abstract or summary"
+    }
+  ],
+  "rules": [
+    "Gate, do not average. A layer is passed only when every statement in it passes, and the level is the number of layers passed in order: let in, pays back, holds. A later layer cannot make up for an earlier one.",
+    "Each sub-index is the mean of its statements on a scale of 0 to 100, with equal weights; together they show the profile. The index number is the level plus the share of the next layer already passed, on the same scale, so work on a later layer cannot raise it.",
+    "The stage does not change the level. It decides which statements are due now and lists the earliest open ones first.",
+    "Every rating needs a record an outsider could check. The evidence link under each statement names it.",
+    "An unrated statement counts as not yet.",
+    "Results stay outside the score. Read the level next to the pod measures and their counter-metrics, because every number here is subject to Goodhart's law."
+  ],
+  "limits": [
+    "This is a diagnostic for one organization. It has not been run in a pilot, and no score has been checked against results.",
+    "The self-check statements, the autonomy defaults and the module level are designs built on early evidence, as the playbook itself says.",
+    "A published benchmark would need a fixed questionnaire, a sample of organizations and frozen weights for each version.",
+    "The layer and stage of the embedding statements are this index's own reading of the build order.",
+    "Chinese policy documents write 智能原生 for AI-native. This index treats the two as the same term."
+  ],
+  "ui": {
+    "nav_label": "Index",
+    "eyebrow": "Diagnostic index",
+    "version_label": "Version {version}",
+    "lead": "One reading of how far the map is true for one organization. It scores the three levels of the map: the conditions that must hold, the systems that are run, and the kernel the work passes through. It is a diagnostic built from this collection, not a validated instrument.",
+    "tile_statements": "Statements",
+    "tile_subs": "Sub-indices",
+    "tile_levels": "Gated levels",
+    "score_h": "Score one organization",
+    "score_p": "Pick the rollout stage first; it decides which statements are due now. Then rate each statement on evidence an outsider could check.",
+    "stage_legend": "Rollout stage",
+    "passes_at": "Passes at",
+    "evidence": "Evidence",
+    "serves": "Serves",
+    "held_in": "Held in",
+    "factor": "Factor {n}",
+    "stage_n": "Stage {n}",
+    "reset": "Clear ratings",
+    "copy": "Copy answers as JSON",
+    "copied": "Copied",
+    "keep_note": "Ratings are kept in this browser only. The copied JSON can be sent to the scoring API or the MCP tool.",
+    "method_h": "How it is computed",
+    "th_sub": "Sub-index",
+    "th_reads": "Reads",
+    "th_scale": "Scale",
+    "th_items": "Statements",
+    "setup_h": "The seven set-up systems it scores",
+    "setup_p": "The map has no set-up system that serves an agentic factor. These seven are built from the twelve deliverables of the Agentic Organization Playbook and are proposed as a seventh thread. They are not on the canvas yet.",
+    "th_system": "System",
+    "th_stage": "Stage",
+    "th_rule": "Rule",
+    "th_routine": "Routine",
+    "th_record": "Record",
+    "th_owner": "Owner",
+    "read_h": "Read with: results stay outside the score",
+    "read_p": "Seven pod measures show whether the level pays back. They are not part of the index, because they cannot be compared across organizations and are the easiest numbers to game.",
+    "read_link": "Open the measurement system",
+    "limits_h": "Limits",
+    "sources_h": "Sources",
+    "sources_p": "{n} sources on AI-native indexes, AI maturity indexes and index method. All were read as search summaries, not in full. Check the original before quoting a figure to a client.",
+    "filter_placeholder": "Filter sources by author, title or year",
+    "filter_label": "Filter sources",
+    "all": "All",
+    "home_card": "Three sub-indices over the map for one organization: the conditions that hold, the systems that run, and the kernel the work passes through.",
+    "home_go": "Open the index",
+    "map_pointer": "Score one organization against this map in the AI-Native Organization Index",
+    "v_level": "Level {level} of {max}: {name}",
+    "v_index": "Index {overall} of 100",
+    "v_rated": "{answered} of {total} rated",
+    "v_on_track": "Every statement due at stage {stage} passes.",
+    "v_behind": "{count} due at stage {stage} still open.",
+    "v_start": "Start here",
+    "v_review": "Ask an outsider to check the evidence for the three ratings you are least sure of, then score again in 90 days.",
+    "v_passed": "passed",
+    "v_open": "{count} open",
+    "v_more": "and {count} more",
+    "nav_contents": "Index contents",
+    "home_counts": "{items} statements · {subs} sub-indices · {levels} gated levels"
+  },
+  "translations": {
+    "Index": [
+      "指数",
+      "指數"
+    ],
+    "AI-Native Organization Index": [
+      "AI 原生组织指数",
+      "AI 原生組織指數"
+    ],
+    "Diagnostic index": [
+      "诊断性指数",
+      "診斷性指數"
+    ],
+    "Version {version}": [
+      "版本 {version}",
+      "版本 {version}"
+    ],
+    "One reading of how far the map is true for one organization. It scores the three levels of the map: the conditions that must hold, the systems that are run, and the kernel the work passes through. It is a diagnostic built from this collection, not a validated instrument.": [
+      "衡量一家组织在多大程度上做到了地图所描述的状态。指数对地图的三个层级评分：必须成立的条件、实际运行的体系，以及工作所经过的内核。它是基于本合集搭建的诊断工具，尚未经过验证。",
+      "衡量一家組織在多大程度上做到了地圖所描述的狀態。指數對地圖的三個層級評分：必須成立的條件、實際運行的體系，以及工作所經過的核心。它是基於本合集搭建的診斷工具，尚未經過驗證。"
+    ],
+    "Statements": [
+      "陈述",
+      "陳述"
+    ],
+    "Sub-indices": [
+      "分指数",
+      "分指數"
+    ],
+    "Gated levels": [
+      "逐层通关等级",
+      "逐層通關等級"
+    ],
+    "Score one organization": [
+      "为一家组织评分",
+      "為一家組織評分"
+    ],
+    "Pick the rollout stage first; it decides which statements are due now. Then rate each statement on evidence an outsider could check.": [
+      "先选择推行阶段，它决定哪些陈述现在就应达标。然后依据外部人士可以核查的证据，为每条陈述评分。",
+      "先選擇推行階段，它決定哪些陳述現在就應達標。然後依據外部人士可以核查的證據，為每條陳述評分。"
+    ],
+    "Rollout stage": [
+      "推行阶段",
+      "推行階段"
+    ],
+    "Passes at": [
+      "达标线",
+      "達標線"
+    ],
+    "Evidence": [
+      "证据",
+      "證據"
+    ],
+    "Serves": [
+      "服务于",
+      "服務於"
+    ],
+    "Held in": [
+      "存放位置",
+      "存放位置"
+    ],
+    "Factor {n}": [
+      "因素 {n}",
+      "因素 {n}"
+    ],
+    "Stage {n}": [
+      "阶段 {n}",
+      "階段 {n}"
+    ],
+    "Clear ratings": [
+      "清除评分",
+      "清除評分"
+    ],
+    "Copy answers as JSON": [
+      "复制评分（JSON）",
+      "複製評分（JSON）"
+    ],
+    "Copied": [
+      "已复制",
+      "已複製"
+    ],
+    "Ratings are kept in this browser only. The copied JSON can be sent to the scoring API or the MCP tool.": [
+      "评分只保存在本浏览器中。复制的 JSON 可以发送给评分 API 或 MCP 工具。",
+      "評分只保存在本瀏覽器中。複製的 JSON 可以傳送給評分 API 或 MCP 工具。"
+    ],
+    "How it is computed": [
+      "计算方法",
+      "計算方法"
+    ],
+    "Sub-index": [
+      "分指数",
+      "分指數"
+    ],
+    "Reads": [
+      "评分对象",
+      "評分對象"
+    ],
+    "Scale": [
+      "量表",
+      "量表"
+    ],
+    "Gate, do not average. A layer is passed only when every statement in it passes, and the level is the number of layers passed in order: let in, pays back, holds. A later layer cannot make up for an earlier one.": [
+      "逐层通关，不取平均。只有一层中的每条陈述都达标，该层才算通过；等级等于依次通过的层数：可以接入、产生回报、守得住。后一层不能弥补前一层的缺失。",
+      "逐層通關，不取平均。只有一層中的每條陳述都達標，該層才算通過；等級等於依次通過的層數：可以接入、產生回報、守得住。後一層不能彌補前一層的缺失。"
+    ],
+    "The stage does not change the level. It decides which statements are due now and lists the earliest open ones first.": [
+      "阶段不改变等级。它决定哪些陈述现在应达标，并把最靠前的未达标项排在最前。",
+      "階段不改變等級。它決定哪些陳述現在應達標，並把最靠前的未達標項排在最前。"
+    ],
+    "Every rating needs a record an outsider could check. The evidence link under each statement names it.": [
+      "每项评分都需要一份外部人士可以核查的记录。每条陈述下方的证据链接指明了这份记录。",
+      "每項評分都需要一份外部人士可以核查的記錄。每條陳述下方的證據連結指明了這份記錄。"
+    ],
+    "An unrated statement counts as not yet.": [
+      "未评分的陈述按“尚未做到”计。",
+      "未評分的陳述按「尚未做到」計。"
+    ],
+    "Results stay outside the score. Read the level next to the pod measures and their counter-metrics, because every number here is subject to Goodhart's law.": [
+      "经营结果不计入分数。请把等级与小组指标及其反向指标放在一起看，因为这里的每个数字都受古德哈特定律影响。",
+      "經營結果不計入分數。請把等級與小組指標及其反向指標放在一起看，因為這裡的每個數字都受古德哈特定律影響。"
+    ],
+    "The seven set-up systems it scores": [
+      "指数所评的七个建设体系",
+      "指數所評的七個建設體系"
+    ],
+    "The map has no set-up system that serves an agentic factor. These seven are built from the twelve deliverables of the Agentic Organization Playbook and are proposed as a seventh thread. They are not on the canvas yet.": [
+      "地图中还没有服务于智能体因素的建设体系。这七个体系由《智能体组织手册》的十二份交付物整理而成，建议作为第七条主线，目前尚未画入画布。",
+      "地圖中還沒有服務於智慧體因素的建設體系。這七個體系由《智慧體組織手冊》的十二份交付項目整理而成，建議作為第七條主線，目前尚未畫入畫布。"
+    ],
+    "System": [
+      "体系",
+      "體系"
+    ],
+    "Stage": [
+      "阶段",
+      "階段"
+    ],
+    "Rule": [
+      "规则",
+      "規則"
+    ],
+    "Routine": [
+      "例行工作",
+      "例行工作"
+    ],
+    "Record": [
+      "记录",
+      "記錄"
+    ],
+    "Owner": [
+      "负责人",
+      "負責人"
+    ],
+    "Read with: results stay outside the score": [
+      "配合阅读：经营结果不计入分数",
+      "配合閱讀：經營結果不計入分數"
+    ],
+    "Seven pod measures show whether the level pays back. They are not part of the index, because they cannot be compared across organizations and are the easiest numbers to game.": [
+      "七项小组指标说明这一等级是否带来回报。它们不计入指数，因为无法跨组织比较，也最容易被人为做高。",
+      "七項小組指標說明這一等級是否帶來回報。它們不計入指數，因為無法跨組織比較，也最容易被人為做高。"
+    ],
+    "Open the measurement system": [
+      "打开衡量体系",
+      "開啟衡量體系"
+    ],
+    "Limits": [
+      "局限",
+      "侷限"
+    ],
+    "This is a diagnostic for one organization. It has not been run in a pilot, and no score has been checked against results.": [
+      "这是面向单个组织的诊断工具。它尚未在试点中运行，分数也未与经营结果对照检验。",
+      "這是面向單一組織的診斷工具。它尚未在試點中運行，分數也未與經營結果對照檢驗。"
+    ],
+    "The self-check statements, the autonomy defaults and the module level are designs built on early evidence, as the playbook itself says.": [
+      "正如手册自己所说，自检陈述、自主等级的默认值和模块层都是基于早期证据的设计。",
+      "正如手冊自己所說，自檢陳述、自主等級的預設值和模組層都是基於早期證據的設計。"
+    ],
+    "A published benchmark would need a fixed questionnaire, a sample of organizations and frozen weights for each version.": [
+      "若要对外发布基准指数，需要固定的问卷、一批样本组织，以及每个版本冻结不变的权重。",
+      "若要對外發布基準指數，需要固定的問卷、一批樣本組織，以及每個版本凍結不變的權重。"
+    ],
+    "The layer and stage of the embedding statements are this index's own reading of the build order.": [
+      "落位类陈述所属的层和阶段，是本指数对建设顺序的自行解读。",
+      "落位類陳述所屬的層和階段，是本指數對建設順序的自行解讀。"
+    ],
+    "Chinese policy documents write 智能原生 for AI-native. This index treats the two as the same term.": [
+      "中文政策文件使用“智能原生”一词。本指数把它与“AI 原生”视为同一术语。",
+      "中文政策文件使用「智能原生」一詞。本指數把它與「AI 原生」視為同一術語。"
+    ],
+    "Sources": [
+      "参考来源",
+      "參考來源"
+    ],
+    "{n} sources on AI-native indexes, AI maturity indexes and index method. All were read as search summaries, not in full. Check the original before quoting a figure to a client.": [
+      "共 {n} 个来源，涉及 AI 原生指数、AI 成熟度指数和指数编制方法。全部只读过检索摘要，未读全文。向客户引用数字前，请核对原文。",
+      "共 {n} 個來源，涉及 AI 原生指數、AI 成熟度指數和指數編製方法。全部只讀過檢索摘要，未讀全文。向客戶引用數字前，請核對原文。"
+    ],
+    "Filter sources by author, title or year": [
+      "按作者、标题或年份筛选来源",
+      "依作者、標題或年份篩選來源"
+    ],
+    "Filter sources": [
+      "筛选来源",
+      "篩選來源"
+    ],
+    "All": [
+      "全部",
+      "全部"
+    ],
+    "Open the index": [
+      "打开指数",
+      "開啟指數"
+    ],
+    "Score one organization against this map in the AI-Native Organization Index": [
+      "用 AI 原生组织指数，对照这张地图为一家组织评分",
+      "用 AI 原生組織指數，對照這張地圖為一家組織評分"
+    ],
+    "Level {level} of {max}: {name}": [
+      "第 {level} 级（共 {max} 级）：{name}",
+      "第 {level} 級（共 {max} 級）：{name}"
+    ],
+    "Index {overall} of 100": [
+      "指数 {overall} / 100",
+      "指數 {overall} / 100"
+    ],
+    "{answered} of {total} rated": [
+      "已评 {answered} / {total}",
+      "已評 {answered} / {total}"
+    ],
+    "Every statement due at stage {stage} passes.": [
+      "阶段 {stage} 应达标的陈述已全部达标。",
+      "階段 {stage} 應達標的陳述已全部達標。"
+    ],
+    "{count} due at stage {stage} still open.": [
+      "阶段 {stage} 应达标的陈述中，还有 {count} 条未达标。",
+      "階段 {stage} 應達標的陳述中，還有 {count} 條未達標。"
+    ],
+    "Start here": [
+      "从这里开始",
+      "從這裡開始"
+    ],
+    "Ask an outsider to check the evidence for the three ratings you are least sure of, then score again in 90 days.": [
+      "请一位外部人士核查你最没有把握的三项评分的证据，90 天后再评一次。",
+      "請一位外部人士核查你最沒有把握的三項評分的證據，90 天後再評一次。"
+    ],
+    "passed": [
+      "已通过",
+      "已通過"
+    ],
+    "{count} open": [
+      "{count} 条未达标",
+      "{count} 條未達標"
+    ],
+    "and {count} more": [
+      "另有 {count} 条",
+      "另有 {count} 條"
+    ],
+    "Not yet let in": [
+      "尚不能接入",
+      "尚不能接入"
+    ],
+    "Let in": [
+      "可以接入",
+      "可以接入"
+    ],
+    "Pays back": [
+      "产生回报",
+      "產生回報"
+    ],
+    "Holds": [
+      "守得住",
+      "守得住"
+    ],
+    "Survive": [
+      "生存",
+      "生存"
+    ],
+    "Perform": [
+      "绩效",
+      "績效"
+    ],
+    "Last": [
+      "长久",
+      "長久"
+    ],
+    "Can agents be let in?": [
+      "能否让智能体加入？",
+      "能否讓智慧體加入？"
+    ],
+    "Does it pay back?": [
+      "能否产生回报？",
+      "能否產生回報？"
+    ],
+    "Does it hold?": [
+      "能否守住优势？",
+      "能否守住優勢？"
+    ],
+    "Founding": [
+      "创立期",
+      "創立期"
+    ],
+    "Professionalizing": [
+      "规范期",
+      "規範期"
+    ],
+    "Scaling": [
+      "扩张期",
+      "擴張期"
+    ],
+    "Coordinating": [
+      "协同期",
+      "協同期"
+    ],
+    "First agents in one unit": [
+      "一个部门里出现第一批智能体",
+      "一個部門裡出現第一批智慧體"
+    ],
+    "One unit runs a full cycle": [
+      "一个部门跑完一个完整周期",
+      "一個部門跑完一個完整週期"
+    ],
+    "Several units, a second module": [
+      "多个部门，接入第二个模块",
+      "多個部門，接入第二個模組"
+    ],
+    "Whole organization, outside agents": [
+      "整个组织，以及外部智能体",
+      "整個組織，以及外部智慧體"
+    ],
+    "Not yet": [
+      "尚未做到",
+      "尚未做到"
+    ],
+    "Partly": [
+      "部分做到",
+      "部分做到"
+    ],
+    "Yes": [
+      "已做到",
+      "已做到"
+    ],
+    "In people's heads": [
+      "只在人的脑子里",
+      "只在人的腦子裡"
+    ],
+    "Written down": [
+      "已写成文字",
+      "已寫成文字"
+    ],
+    "Run on a calendar": [
+      "按日历运行",
+      "按行事曆運行"
+    ],
+    "Measured and improved": [
+      "有衡量并持续改进",
+      "有衡量並持續改進"
+    ],
+    "Conditions": [
+      "条件",
+      "條件"
+    ],
+    "Set-up": [
+      "体系",
+      "體系"
+    ],
+    "Embedding": [
+      "落位",
+      "落位"
+    ],
+    "What must be true: the ten factors of the agentic organization.": [
+      "必须成立的条件：智能体组织的十项因素。",
+      "必須成立的條件：智慧體組織的十項因素。"
+    ],
+    "What is run: seven systems, each with a rule, a routine, a record and one owner.": [
+      "实际运行的体系：七个体系，各有一条规则、一项例行工作、一份记录和一位负责人。",
+      "實際運行的體系：七個體系，各有一條規則、一項例行工作、一份記錄和一位負責人。"
+    ],
+    "Where it lives: the kernel, the build gates and the modules behind the check.": [
+      "落在哪里：内核、建设关口，以及接入统一检查的模块。",
+      "落在哪裡：核心、建設關口，以及接入統一檢查的模組。"
+    ],
+    "The ten factors of the agentic organization": [
+      "智能体组织的十项因素",
+      "智慧體組織的十項因素"
+    ],
+    "Seven agentic set-up systems, each a rule, a routine, a record and one owner": [
+      "七个智能体建设体系，各有规则、例行工作、记录和一位负责人",
+      "七個智慧體建設體系，各有規則、例行工作、記錄和一位負責人"
+    ],
+    "The six kernel pieces, the five build gates and the business modules behind the check": [
+      "内核的六个部分、五个建设关口，以及接入统一检查的业务模块",
+      "核心的六個部分、五個建設關口，以及接入統一檢查的業務模組"
+    ],
+    "Work planned first": [
+      "先规划工作",
+      "先規劃工作"
+    ],
+    "One registry": [
+      "统一登记库",
+      "統一登記庫"
+    ],
+    "Human sponsor": [
+      "指定人类负责人",
+      "指定人類負責人"
+    ],
+    "Platform authority": [
+      "平台权限",
+      "平臺許可權"
+    ],
+    "Redesigned workflows": [
+      "重做工作流程",
+      "重做工作流程"
+    ],
+    "Earned autonomy": [
+      "逐步获得自主权",
+      "逐步獲得自主權"
+    ],
+    "Measured results": [
+      "衡量结果",
+      "衡量結果"
+    ],
+    "Delegate, review, escalate": [
+      "委派、审核、升级处理",
+      "委派、稽核、升級處理"
+    ],
+    "Path for juniors": [
+      "初级人员成长路径",
+      "初級人員成長路徑"
+    ],
+    "Trust and law": [
+      "信任与法律",
+      "信任與法律"
+    ],
+    "Every task type an agent does was given to it on purpose, against written criteria.": [
+      "智能体承担的每一类任务，都是依据书面标准有意分配给它的。",
+      "智慧體承擔的每一類任務，都是依據書面標準有意分配給它的。"
+    ],
+    "We can list every agent at work, what it may do, and which person sponsors it.": [
+      "我们能列出每一个在岗的智能体、它可以做什么，以及由谁负责。",
+      "我們能列出每一個在崗的智慧體、它可以做什麼，以及由誰負責。"
+    ],
+    "For any agent output, we can name the person accountable for it within a minute.": [
+      "对智能体的任何一项产出，我们都能在一分钟内说出对它负责的人。",
+      "對智慧體的任何一項產出，我們都能在一分鐘內說出對它負責的人。"
+    ],
+    "An agent cannot take an action its role does not allow, even when it is told to.": [
+      "即使被要求，智能体也无法执行其角色不允许的操作。",
+      "即使被要求，智慧體也無法執行其角色不允許的操作。"
+    ],
+    "In at least one process, the steps and the team changed, not only the tools.": [
+      "至少有一个流程改变了步骤和团队，而不只是换了工具。",
+      "至少有一個流程改變了步驟和團隊，而不只是換了工具。"
+    ],
+    "Each agent's freedom to act is set per kind of task, on evaluation evidence, and has been lowered at least once.": [
+      "每个智能体的自主权限都按任务类型、依据评测证据设定，并且至少下调过一次。",
+      "每個智慧體的自主許可權都按任務類型、依據評測證據設定，並且至少下調過一次。"
+    ],
+    "For our main agent use, we have a measured before-and-after, not only people's impressions.": [
+      "对最主要的智能体应用，我们有前后对比的实测数据，而不只是人的印象。",
+      "對最主要的智慧體應用，我們有前後對比的實測數據，而不只是人的印象。"
+    ],
+    "Everyone who sponsors an agent has been trained and assessed on delegating, reviewing and escalating.": [
+      "每一位智能体负责人都接受过委派、审核和升级处理的培训与考核。",
+      "每一位智慧體負責人都接受過委派、稽核和升級處理的培訓與考核。"
+    ],
+    "We can name the work on which new staff learn judgment now that agents do the entry-level tasks.": [
+      "在智能体接手入门级任务之后，我们能说出新员工靠哪些工作来练判断力。",
+      "在智慧體接手入門級任務之後，我們能說出新員工靠哪些工作來練判斷力。"
+    ],
+    "Every people decision names a human decider and a reason, and every agent action can be traced.": [
+      "每一项涉及人的决定都写明由谁决定及其理由，智能体的每一个操作都可以追溯。",
+      "每一項涉及人的決定都寫明由誰決定及其理由，智慧體的每一個操作都可以追溯。"
+    ],
+    "Work planning": [
+      "工作规划",
+      "工作規劃"
+    ],
+    "Registry and sponsorship": [
+      "登记与负责人",
+      "登記與負責人"
+    ],
+    "Access and authority": [
+      "访问与授权",
+      "存取與授權"
+    ],
+    "Evaluation and autonomy": [
+      "评测与自主权",
+      "評測與自主權"
+    ],
+    "Pod review": [
+      "小组复盘",
+      "小組檢討"
+    ],
+    "Apprenticeship": [
+      "学徒培养",
+      "學徒培養"
+    ],
+    "Law and record": [
+      "法律与记录",
+      "法律與記錄"
+    ],
+    "Each unit decides which task types go to a person, an agent or a pair, against written criteria.": [
+      "每个部门依据书面标准，决定每类任务交给人、智能体还是人机搭档。",
+      "每個部門依據書面標準，決定每類任務交給人、智慧體還是人機搭檔。"
+    ],
+    "Every agent is registered with its own identity, its purpose, the tools it can reach and a named sponsor.": [
+      "每个智能体都已登记，有独立身份、用途、可调用的工具和一位指定负责人。",
+      "每個智慧體都已登記，有獨立身分、用途、可呼叫的工具和一位指定負責人。"
+    ],
+    "Roles, limits and separation of duties are written as rules, and one check runs before every action.": [
+      "角色、权限上限和职责分离都写成规则，每个操作执行前都经过同一个检查。",
+      "角色、許可權上限和職責分離都寫成規則，每個操作執行前都經過同一個檢查。"
+    ],
+    "Autonomy is granted per task type on evaluation evidence, reviewed by sponsors, and lowered after incidents.": [
+      "自主权按任务类型、依据评测证据授予，由负责人复核，出现事故后下调。",
+      "自主權按任務類型、依據評測證據授予，由負責人覆核，出現事故後下調。"
+    ],
+    "Each pod reviews outcome, cost per outcome and correction rate against a baseline recorded before launch.": [
+      "每个小组对照上线前记录的基线，复盘成果、单位成果成本和纠错率。",
+      "每個小組對照上線前記錄的基線，檢討成果、單位成果成本和糾錯率。"
+    ],
+    "Each role family keeps a planned number of junior seats and the practice tasks on which they learn judgment.": [
+      "每个岗位序列保留计划数量的初级岗位，并明确他们用来练判断力的实操任务。",
+      "每個職位序列保留計劃數量的初級職位，並明確他們用來練判斷力的實作任務。"
+    ],
+    "Every people decision names a human decider and a reason, and the law in scope is reviewed on a schedule.": [
+      "每一项涉及人的决定都写明由谁决定及其理由，适用法律按计划定期复核。",
+      "每一項涉及人的決定都寫明由誰決定及其理由，適用法律按計劃定期覆核。"
+    ],
+    "Task types by human, agent or pair, against written criteria": [
+      "依据书面标准，把任务类型分给人、智能体或人机搭档",
+      "依據書面標準，把任務類型分給人、智慧體或人機搭檔"
+    ],
+    "Quarterly task review": [
+      "每季度任务复核",
+      "每季任務覆核"
+    ],
+    "Work plan; module map and boundary rules": [
+      "工作规划表；模块地图与边界规则",
+      "工作規劃表；模組地圖與邊界規則"
+    ],
+    "Unit head": [
+      "部门负责人",
+      "部門負責人"
+    ],
+    "One identity, one purpose and one named sponsor per agent": [
+      "每个智能体有一个身份、一个用途和一位指定负责人",
+      "每個智慧體有一個身分、一個用途和一位指定負責人"
+    ],
+    "Monthly count; joiner, mover and leaver steps": [
+      "每月清点；入职、调岗、离职步骤",
+      "每月清點；入職、調職、離職步驟"
+    ],
+    "Scope tree and principal list; agent register": [
+      "范围树与主体清单；智能体登记册",
+      "範圍樹與主體清單；智慧體登記冊"
+    ],
+    "People lead with technology lead": [
+      "人力负责人与技术负责人",
+      "人力負責人與技術負責人"
+    ],
+    "Six base roles, limits per role, separation of duties": [
+      "六个基础角色、各角色权限上限、职责分离",
+      "六個基礎角色、各角色許可權上限、職責分離"
+    ],
+    "Twice-yearly access review; a drill each quarter": [
+      "每半年权限复核；每季度一次演练",
+      "每半年許可權覆核；每季一次演練"
+    ],
+    "Permission manifests; authority rules": [
+      "权限清单；授权规则",
+      "許可權清單；授權規則"
+    ],
+    "Risk owner with technology lead": [
+      "风险负责人与技术负责人",
+      "風險負責人與技術負責人"
+    ],
+    "Autonomy per task type, on evidence; who may sponsor": [
+      "按任务类型、凭证据授予自主权；谁可以担任负责人",
+      "按任務類型、憑證據授予自主權；誰可以擔任負責人"
+    ],
+    "Weekly sample review; review at every grant, version change and incident": [
+      "每周抽样复核；每次授权、版本变更和事故后复核",
+      "每週抽樣覆核；每次授權、版本變更和事故後覆核"
+    ],
+    "Skill list; reference tasks; autonomy grants": [
+      "技能清单；参考任务；自主权授予记录",
+      "技能清單；參考任務；自主權授予記錄"
+    ],
+    "Sponsor with the risk owner": [
+      "负责人与风险负责人",
+      "負責人與風險負責人"
+    ],
+    "A baseline before launch; every cost measure read with a quality measure": [
+      "上线前记录基线；每个成本指标都配一个质量指标一起看",
+      "上線前記錄基線；每個成本指標都配一個品質指標一起看"
+    ],
+    "Monthly pod review": [
+      "每月小组复盘",
+      "每月小組檢討"
+    ],
+    "Pod scorecard": [
+      "小组记分卡",
+      "小組記分卡"
+    ],
+    "Pod lead with finance": [
+      "小组负责人与财务",
+      "小組負責人與財務"
+    ],
+    "Junior seats per role family, funded as training": [
+      "每个岗位序列的初级岗位数，按培训预算出资",
+      "每個職位序列的初級職位數，按培訓預算出資"
+    ],
+    "Onboarding; yearly pipeline review": [
+      "入职培训；每年人才梯队复核",
+      "入職培訓；每年人才梯隊覆核"
+    ],
+    "Apprenticeship plan": [
+      "学徒培养计划",
+      "學徒培養計劃"
+    ],
+    "People lead": [
+      "人力负责人",
+      "人力負責人"
+    ],
+    "A human decider and a reason for every people decision": [
+      "每项涉及人的决定都有人类决定者和理由",
+      "每項涉及人的決定都有人類決定者和理由"
+    ],
+    "Incident review; yearly review of law and a people-decision sample": [
+      "事故复盘；每年复核适用法律并抽查涉及人的决定",
+      "事故檢討；每年覆核適用法律並抽查涉及人的決定"
+    ],
+    "Audit log; people-decision record": [
+      "审计日志；涉及人的决定记录",
+      "稽核日誌；涉及人的決定記錄"
+    ],
+    "Risk owner": [
+      "风险负责人",
+      "風險負責人"
+    ],
+    "Work plan: task types by human, agent or pair": [
+      "工作规划表：按人、智能体或人机搭档划分任务类型",
+      "工作規劃表：按人、智慧體或人機搭檔劃分任務類型"
+    ],
+    "Module map and boundary rules": [
+      "模块地图与边界规则",
+      "模組地圖與邊界規則"
+    ],
+    "Scope tree and principal list": [
+      "范围树与主体清单",
+      "範圍樹與主體清單"
+    ],
+    "Agent register with sponsors": [
+      "智能体登记册（含负责人）",
+      "智慧體登記冊（含負責人）"
+    ],
+    "Base roles and permission manifests": [
+      "基础角色与权限清单",
+      "基礎角色與許可權清單"
+    ],
+    "Authority rules: limits and separation of duties": [
+      "授权规则：权限上限与职责分离",
+      "授權規則：許可權上限與職責分離"
+    ],
+    "Skill ontology with levels and evidence": [
+      "技能本体（含等级与证据）",
+      "技能本體（含等級與證據）"
+    ],
+    "Reference tasks and evaluation set per role": [
+      "各角色的参考任务与评测集",
+      "各角色的參考任務與評測集"
+    ],
+    "Autonomy ladder and grant rules": [
+      "自主权阶梯与授予规则",
+      "自主權階梯與授予規則"
+    ],
+    "Pod scorecard: outcome, cost, corrections": [
+      "小组记分卡：成果、成本、纠错",
+      "小組記分卡：成果、成本、糾錯"
+    ],
+    "Apprenticeship plan for junior roles": [
+      "初级岗位学徒培养计划",
+      "初級職位學徒培養計劃"
+    ],
+    "Audit log and people-decision record": [
+      "审计日志与涉及人的决定记录",
+      "稽核日誌與涉及人的決定記錄"
+    ],
+    "Work": [
+      "工作",
+      "工作"
+    ],
+    "Workforce": [
+      "人员",
+      "人員"
+    ],
+    "Identity": [
+      "识别",
+      "識別"
+    ],
+    "Authority": [
+      "授权",
+      "授權"
+    ],
+    "Strategy and Goals": [
+      "战略与目标",
+      "戰略與目標"
+    ],
+    "Knowledge and Learning": [
+      "知识与学习",
+      "知識與學習"
+    ],
+    "Events and Audit": [
+      "事件与审计",
+      "事件與審計"
+    ],
+    "Governance, Risk and Compliance": [
+      "治理、风险与合规",
+      "治理、風險與合規"
+    ],
+    "Definitions": [
+      "定义",
+      "定義"
+    ],
+    "Gateway": [
+      "网关",
+      "閘道器"
+    ],
+    "Access slice": [
+      "权限检查",
+      "許可權檢查"
+    ],
+    "Org and registry": [
+      "组织与登记库",
+      "組織與登記庫"
+    ],
+    "Agent lifecycle": [
+      "智能体生命周期",
+      "智慧體生命週期"
+    ],
+    "People development": [
+      "人员发展",
+      "人員發展"
+    ],
+    "Second module joins": [
+      "接入第二个模块",
+      "接入第二個模組"
+    ],
+    "Modules behind the check": [
+      "接入统一检查的模块",
+      "接入統一檢查的模組"
+    ],
+    "Where it lives": [
+      "落在哪里",
+      "落在哪裡"
+    ],
+    "Gate 1": [
+      "关口 1",
+      "關口 1"
+    ],
+    "Gate 2": [
+      "关口 2",
+      "關口 2"
+    ],
+    "Gate 3": [
+      "关口 3",
+      "關口 3"
+    ],
+    "Gate 4": [
+      "关口 4",
+      "關口 4"
+    ],
+    "Gate 5": [
+      "关口 5",
+      "關口 5"
+    ],
+    "One principal exists for every person, agent, service and outside party.": [
+      "每个人、智能体、服务和外部方都有且只有一个主体身份。",
+      "每個人、智慧體、服務和外部方都有且只有一個主體身分。"
+    ],
+    "Permission rules, approval limits and autonomy grants are held in one place.": [
+      "权限规则、审批上限和自主权授予都集中存放在一处。",
+      "許可權規則、審批上限和自主權授予都集中存放在一處。"
+    ],
+    "An answer of 'needs approval' opens a task in one work queue.": [
+      "检查结果为“需要审批”时，会在统一的工作队列中生成一项任务。",
+      "檢查結果為「需要審批」時，會在統一的工作佇列中產生一項任務。"
+    ],
+    "Every decision and every tool call is written to one log.": [
+      "每一次判定和每一次工具调用都写入同一份日志。",
+      "每一次判定和每一次工具呼叫都寫入同一份日誌。"
+    ],
+    "Every app passes each permission through one check.": [
+      "每个应用的每项权限都通过同一个检查入口判断。",
+      "每個應用的每項許可權都通過同一個檢查入口判斷。"
+    ],
+    "At least one app reads its users and limits from Workforce.": [
+      "至少有一个应用从人员模块读取用户及其权限上限。",
+      "至少有一個應用從人員模組讀取使用者及其許可權上限。"
+    ],
+    "At least one agent has earned a higher autonomy level on evidence.": [
+      "至少有一个智能体凭证据升到了更高的自主等级。",
+      "至少有一個智慧體憑證據升到了更高的自主等級。"
+    ],
+    "At least one unit has completed a plan-to-evaluate cycle.": [
+      "至少有一个部门完成了从计划到评估的完整周期。",
+      "至少有一個部門完成了從計劃到評估的完整週期。"
+    ],
+    "Concepts, code lists and metric definitions are registered once and reused by every app.": [
+      "概念、代码表和指标定义只登记一次，所有应用共用。",
+      "概念、代碼表和指標定義只登記一次，所有應用共用。"
+    ],
+    "A second module has joined, and the kernel needed no change.": [
+      "第二个模块已经接入，内核无需改动。",
+      "第二個模組已經接入，核心無需改動。"
+    ],
+    "One module catalogue routes every call and applies rate limits.": [
+      "由一份模块目录为每次调用选路并执行限流。",
+      "由一份模組目錄為每次呼叫選路並執行限流。"
+    ],
+    "Every business module in use passes its permissions through the one check.": [
+      "每个在用的业务模块都通过这个统一检查判断权限。",
+      "每個在用的業務模組都通過這個統一檢查判斷許可權。"
+    ],
+    "Outcome per pod": [
+      "每个小组的成果",
+      "每個小組的成果"
+    ],
+    "Cost per outcome": [
+      "单位成果成本",
+      "單位成果成本"
+    ],
+    "Human correction rate": [
+      "人工纠错率",
+      "人工糾錯率"
+    ],
+    "Escalation quality": [
+      "升级处理质量",
+      "升級處理品質"
+    ],
+    "Time to proficiency": [
+      "达到熟练所需时间",
+      "達到熟練所需時間"
+    ],
+    "Time to each autonomy level": [
+      "达到各自主等级所需时间",
+      "達到各自主等級所需時間"
+    ],
+    "Agents per sponsor": [
+      "每位负责人对应的智能体数",
+      "每位負責人對應的智慧體數"
+    ],
+    "AI-native indexes": [
+      "AI 原生指数",
+      "AI 原生指數"
+    ],
+    "AI maturity indexes": [
+      "AI 成熟度指数",
+      "AI 成熟度指數"
+    ],
+    "Index method": [
+      "指数编制方法",
+      "指數編製方法"
+    ],
+    "Abstract or summary": [
+      "摘要或综述",
+      "摘要或綜述"
+    ],
+    "Index contents": [
+      "指数目录",
+      "指數目錄"
+    ],
+    "Three sub-indices over the map for one organization: the conditions that hold, the systems that run, and the kernel the work passes through.": [
+      "针对一家组织、覆盖整张地图的三个分指数：成立的条件、运行的体系，以及工作所经过的内核。",
+      "針對一家組織、涵蓋整張地圖的三個分指數：成立的條件、運行的體系，以及工作所經過的核心。"
+    ],
+    "Each sub-index is the mean of its statements on a scale of 0 to 100, with equal weights; together they show the profile. The index number is the level plus the share of the next layer already passed, on the same scale, so work on a later layer cannot raise it.": [
+      "每个分指数是其各条陈述的等权平均，折算为 0 至 100 分；三个分指数合起来呈现轮廓。指数数值等于已达到的等级加上下一层已达标的比例，同样折算为 0 至 100 分，因此后一层的工作无法把它抬高。",
+      "每個分指數是其各條陳述的等權平均，折算為 0 至 100 分；三個分指數合起來呈現輪廓。指數數值等於已達到的等級加上下一層已達標的比例，同樣折算為 0 至 100 分，因此後一層的工作無法把它抬高。"
+    ],
+    "{items} statements · {subs} sub-indices · {levels} gated levels": [
+      "{items} 项评估 · {subs} 个子指数 · {levels} 个递进等级",
+      "{items} 項評估 · {subs} 個子指數 · {levels} 個遞進等級"
+    ]
+  }
+}
