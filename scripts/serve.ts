@@ -1,9 +1,10 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 
-const routes = new Map([
+const routes = new Map<string, [string, string]>([
   ['/', ['public/index.html', 'text/html']],
-  ['/assets/i18n.js', ['public/assets/i18n.js', 'text/javascript']],
+  ...['i18n', 'ai-index', 'ai-index-score', 'ai-index-messages'].map((name): [string, [string, string]] =>
+    ['/assets/' + name + '.js', ['public/assets/' + name + '.js', 'text/javascript']]),
 ]);
 const port = Number(process.env.PORT ?? 4173);
 createServer(async (request, response) => {

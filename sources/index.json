@@ -4,6 +4,10 @@
     "url": "https://aaif.io/blog/a2a-joins-aaif"
   },
   {
+    "title": "GitLab, The AI maturity ladder (AI-native playbook)",
+    "url": "https://about.gitlab.com/ai-native-playbook/about/maturity-ladder/"
+  },
+  {
     "title": "Scullen, Mount and Goff, Understanding the latent structure of job performance ratings (Journal of Applied Psychology, 2000)",
     "url": "https://academicnewsletter.sufe.edu.cn/info/372766"
   },
@@ -14,6 +18,10 @@
   {
     "title": "AgEcon Search, impact of Tropicana's package redesign on sales",
     "url": "https://ageconsearch.umn.edu/record/104330"
+  },
+  {
+    "title": "Becker, Knackstedt and Pöppelbuß, Developing maturity models for IT management: a procedure model and its application (BISE, 2009)",
+    "url": "https://aisel.aisnet.org/bise/vol1/iss3/1"
   },
   {
     "title": "ANA, System1: how creative consistency works (KitKat example)",
@@ -96,6 +104,10 @@
     "url": "https://commoncog.com/c/cases/amazon-incentives-category-expansion/"
   },
   {
+    "title": "Pöppelbuß and Röglinger, What makes a useful maturity model? A framework of general design principles (ECIS, 2011)",
+    "url": "https://core.ac.uk/download/301351448.pdf"
+  },
+  {
     "title": "Harvard Law School Forum, The Wells Fargo cross-selling scandal",
     "url": "https://corpgov.law.harvard.edu/2019/02/06/the-wells-fargo-cross-selling-scandal-2/"
   },
@@ -114,6 +126,10 @@
   {
     "title": "Gartenberg, Prat and Serafeim, Corporate purpose and financial performance (2019)",
     "url": "https://dash.harvard.edu/handle/1/30903237"
+  },
+  {
+    "title": "中国信通院人工智能研究所, 智能原生（AI Native）研究报告 1.0：企业智能原生转型框架与实践 (2026), Eastmoney copy",
+    "url": "https://data.eastmoney.com/report/info/AP202611091831543127.html"
   },
   {
     "title": "Goold and Campbell, Do you have a well-designed organization? (HBR, 2002)",
@@ -280,6 +296,14 @@
     "url": "https://microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization"
   },
   {
+    "title": "MITRE, AI Maturity Model and Organizational Assessment Tool Guide (2023)",
+    "url": "https://mitre.org/sites/default/files/2023-11/PR-22-1879-MITRE-AI-Maturity-Model-and-Organizational-Assessment-Tool-Guide.pdf"
+  },
+  {
+    "title": "MIT Sloan on MIT CISR, How to boost your organization's AI maturity level",
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/how-to-boost-your-organizations-ai-maturity-level"
+  },
+  {
     "title": "MIT Sloan, Nobel Prize lecture: lessons on managing employee incentives (Holmström)",
     "url": "https://mitsloan.mit.edu/ideas-made-to-matter/nobel-prize-lecture-lessons-managing-employee-incentives"
   },
@@ -302,6 +326,10 @@
   {
     "title": "Churchill and Lewis, The five stages of small business growth (HBR, 1983)",
     "url": "https://papers.ssrn.com/abstract=1504517"
+  },
+  {
+    "title": "Sadiq, Safie, Abd Rahman and Goudarzi, Artificial intelligence maturity model: a systematic literature review (PeerJ Computer Science, 2021)",
+    "url": "https://peerj.com/articles/cs-661"
   },
   {
     "title": "PetaPixel, Why Kodak died and Fujifilm thrived (2018)",
@@ -336,12 +364,20 @@
     "url": "https://research.tilburguniversity.edu/en/publications/how-well-does-consumer-based-brand-equity-align-with-sales-based-/"
   },
   {
+    "title": "Towards AI-driven organizations: an interview study and maturity model (TU Eindhoven research portal)",
+    "url": "https://research.tue.nl/en/publications/towards-ai-driven-organizations/"
+  },
+  {
     "title": "Google re:Work, Set goals with OKRs",
     "url": "https://rework.withgoogle.com/en/guides/set-goals-with-okrs"
   },
   {
     "title": "Google re:Work, Understand team effectiveness",
     "url": "https://rework.withgoogle.com/en/guides/understanding-team-effectiveness"
+  },
+  {
+    "title": "Searce, The future of AI-native operations: the AI-Native Index (AINI)",
+    "url": "https://searce.com/archive/article-the-future-of-ai-native-operations"
   },
   {
     "title": "Search Engine Land, How AI media partnerships influence brand visibility in generative AI",
@@ -484,6 +520,10 @@
     "url": "https://www.dol.gov/agencies/eta/onet"
   },
   {
+    "title": "DoNews, 首个企业应用 AI 成熟度模型 AIM² 亮相外滩大会",
+    "url": "https://www.donews.com/news/detail/4/6108908.html"
+  },
+  {
     "title": "Raynor and Ahmed, Three rules for making a company truly great (HBR, 2013)",
     "url": "https://www.dsg.univr.it/documenti/OccorrenzaIns/matdid/matdid734140.pdf"
   },
@@ -506,6 +546,10 @@
   {
     "title": "Gallup, Span of control: what's the optimal team size for managers? (January 2026)",
     "url": "https://www.gallup.com/workplace/700718/span-control-optimal-team-size-managers.aspx"
+  },
+  {
+    "title": "Gartner, What \"AI-native\" means for enterprise organizations",
+    "url": "https://www.gartner.com/en/articles/ai-native"
   },
   {
     "title": "Global Law Office, Practical issues of democratic procedure in Chinese labor law (2019)",
@@ -534,6 +578,10 @@
   {
     "title": "Ordóñez, Schweitzer, Galinsky and Bazerman, Goals gone wild (2009)",
     "url": "https://www.hks.harvard.edu/publications/goals-gone-wild-systematic-side-effects-overprescribing-goal-setting"
+  },
+  {
+    "title": "IDC, Inside the 2026 AI MaturityScape Benchmark: AI-Fueled Organization",
+    "url": "https://www.idc.com/resource-center/blog/ambition-is-everywhere-maturity-is-rare-inside-idcs-2026-ai-maturityscape-benchmark/"
   },
   {
     "title": "IMD, Has Nike lost its stride? (case study)",
@@ -652,6 +700,10 @@
     "url": "https://www.nrn.com/workforce/why-most-multi-unit-manager-training-falls-short"
   },
   {
+    "title": "OECD and JRC, Handbook on Constructing Composite Indicators: Methodology and User Guide (2008)",
+    "url": "https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html"
+  },
+  {
     "title": "Romaniuk, Building Distinctive Brand Assets (Oxford University Press, 2018), contents",
     "url": "https://www.oup.com.au/books/higher-education/business-marketing/9780190311506"
   },
@@ -668,12 +720,20 @@
     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm"
   },
   {
+    "title": "Carnegie Mellon SEI, AI Adoption Maturity Model overview (2025)",
+    "url": "https://www.sei.cmu.edu/documents/6413/AI-Maturity-Model-Overview.pdf"
+  },
+  {
     "title": "People CMM",
     "url": "https://www.sei.cmu.edu/library/people-capability-maturity-model"
   },
   {
     "title": "Semrush, 2026 AI Visibility Index announcement",
     "url": "https://www.semrush.com/news/463141-semrush-releases-expanded-2026-ai-visibility-index-analyzing-126-million-ai-search-prompts/"
+  },
+  {
+    "title": "ServiceNow, Enterprise AI Maturity Index 2026",
+    "url": "https://www.servicenow.com/workflow/ai/enterprise-ai-maturity-index-2026.html"
   },
   {
     "title": "SIOP, Is cognitive ability the best predictor of job performance? (summary of Sackett and others)",
